@@ -1,8 +1,8 @@
 {
   "_source": "scripts/build_section_classifications.py applied to data/derived/chapter_sections.json",
-  "_count": 523,
-  "_mc_sections": 150,
-  "_non_mc_sections": 373,
+  "_count": 537,
+  "_mc_sections": 153,
+  "_non_mc_sections": 384,
   "_note": "Per-section MC POV classifications, used by predict_rolls.py to compute CP-earning word counts. Overrides for ambiguous headers are listed in the script. Explicit curator section eligibility toggles and curated span_overrides from existing entries are preserved across regeneration.",
   "classifications": {
     "1@0": {
@@ -8755,6 +8755,204 @@
           "reason_code": "section_header",
           "note": "generated from chapter section header",
           "excerpt": "Addendum Apeiron"
+        }
+      ]
+    },
+    "121.2@0": {
+      "chapter_num": "121.2",
+      "section_index": 0,
+      "header": null,
+      "counts_for_cp": false,
+      "reason": "implicit but tiny (3w) — scaffolding/AN",
+      "span_overrides": [
+        {
+          "word_offset_start": 0,
+          "word_offset_end": 3,
+          "counts_for_cp": false,
+          "reason_code": "chapter_title_header",
+          "note": "generated from chapter section header",
+          "excerpt": ""
+        }
+      ]
+    },
+    "121.2@1": {
+      "chapter_num": "121.2",
+      "section_index": 1,
+      "header": "121.2 Interlude Dragon",
+      "counts_for_cp": false,
+      "reason": "chapter-title interlude 'dragon'",
+      "span_overrides": [
+        {
+          "word_offset_start": 3,
+          "word_offset_end": 6,
+          "counts_for_cp": false,
+          "reason_code": "section_header",
+          "note": "generated from chapter section header",
+          "excerpt": "121.2 Interlude Dragon"
+        }
+      ]
+    },
+    "121.3@0": {
+      "chapter_num": "121.3",
+      "section_index": 0,
+      "header": null,
+      "counts_for_cp": false,
+      "reason": "implicit but tiny (3w) — scaffolding/AN",
+      "span_overrides": [
+        {
+          "word_offset_start": 0,
+          "word_offset_end": 3,
+          "counts_for_cp": false,
+          "reason_code": "chapter_title_header",
+          "note": "generated from chapter section header",
+          "excerpt": ""
+        }
+      ]
+    },
+    "121.3@1": {
+      "chapter_num": "121.3",
+      "section_index": 1,
+      "header": "121.3 Interlude David",
+      "counts_for_cp": false,
+      "reason": "chapter-title interlude 'david'",
+      "span_overrides": [
+        {
+          "word_offset_start": 3,
+          "word_offset_end": 6,
+          "counts_for_cp": false,
+          "reason_code": "section_header",
+          "note": "generated from chapter section header",
+          "excerpt": "121.3 Interlude David"
+        }
+      ]
+    },
+    "121.4@0": {
+      "chapter_num": "121.4",
+      "section_index": 0,
+      "header": null,
+      "counts_for_cp": false,
+      "reason": "implicit but tiny (3w) — scaffolding/AN",
+      "span_overrides": [
+        {
+          "word_offset_start": 0,
+          "word_offset_end": 3,
+          "counts_for_cp": false,
+          "reason_code": "chapter_title_header",
+          "note": "generated from chapter section header",
+          "excerpt": ""
+        }
+      ]
+    },
+    "121.4@1": {
+      "chapter_num": "121.4",
+      "section_index": 1,
+      "header": "121.4 Interlude Rebecca",
+      "counts_for_cp": false,
+      "reason": "chapter-title interlude 'rebecca'",
+      "span_overrides": [
+        {
+          "word_offset_start": 3,
+          "word_offset_end": 6,
+          "counts_for_cp": false,
+          "reason_code": "section_header",
+          "note": "generated from chapter section header",
+          "excerpt": "121.4 Interlude Rebecca"
+        }
+      ]
+    },
+    "122@0": {
+      "chapter_num": "122",
+      "section_index": 0,
+      "header": null,
+      "counts_for_cp": false,
+      "reason": "implicit + AN + tiny (116w)"
+    },
+    "122@1": {
+      "chapter_num": "122",
+      "section_index": 1,
+      "header": "122 Deployment - Addendum Scrub",
+      "counts_for_cp": true,
+      "reason": "header matches chapter main title"
+    },
+    "122@2": {
+      "chapter_num": "122",
+      "section_index": 2,
+      "header": "Addendum Scrub",
+      "counts_for_cp": false,
+      "reason": "addendum 'scrub' (non-Joe)",
+      "span_overrides": [
+        {
+          "word_offset_start": 7154,
+          "word_offset_end": 7156,
+          "counts_for_cp": false,
+          "reason_code": "section_header",
+          "note": "generated from chapter section header",
+          "excerpt": "Addendum Scrub"
+        }
+      ]
+    },
+    "122@3": {
+      "chapter_num": "122",
+      "section_index": 3,
+      "header": "Jumpchain abilities this chapter:",
+      "counts_for_cp": false,
+      "reason": "perks footer",
+      "span_overrides": [
+        {
+          "word_offset_start": 12045,
+          "word_offset_end": 12049,
+          "counts_for_cp": false,
+          "reason_code": "section_header",
+          "note": "generated from chapter section header",
+          "excerpt": "Jumpchain abilities this chapter:"
+        }
+      ]
+    },
+    "122.1@0": {
+      "chapter_num": "122.1",
+      "section_index": 0,
+      "header": null,
+      "counts_for_cp": false,
+      "reason": "implicit but tiny (6w) — scaffolding/AN"
+    },
+    "122.1@1": {
+      "chapter_num": "122.1",
+      "section_index": 1,
+      "header": "122.1 Interlude Andre - Addendum PHO",
+      "counts_for_cp": false,
+      "reason": "chapter-title interlude 'andre'"
+    },
+    "122.1@2": {
+      "chapter_num": "122.1",
+      "section_index": 2,
+      "header": "Interlude Andre",
+      "counts_for_cp": false,
+      "reason": "interlude 'andre' (non-Joe)",
+      "span_overrides": [
+        {
+          "word_offset_start": 12,
+          "word_offset_end": 14,
+          "counts_for_cp": false,
+          "reason_code": "section_header",
+          "note": "generated from chapter section header",
+          "excerpt": "Interlude Andre"
+        }
+      ]
+    },
+    "122.1@3": {
+      "chapter_num": "122.1",
+      "section_index": 3,
+      "header": "Addendum PHO",
+      "counts_for_cp": false,
+      "reason": "addendum 'pho' (non-Joe)",
+      "span_overrides": [
+        {
+          "word_offset_start": 21797,
+          "word_offset_end": 21799,
+          "counts_for_cp": false,
+          "reason_code": "section_header",
+          "note": "generated from chapter section header",
+          "excerpt": "Addendum PHO"
         }
       ]
     }
