@@ -26,21 +26,15 @@ That split is the single most useful thing here for a future attempt: the retrie
 half is sound and does not need re-deriving; the structural-inference half is the unsolved
 problem, and it is a prompt-and-exemplar problem rather than a plumbing one.
 
-### Where the code went
+### What happened to the code
 
-Parked on the long-lived branch **`parked/stage2-inference`** (on `origin`), deliberately kept off
-`main` so it is not mistaken for a foundation. That branch is also the full archive of the curation
-workstream's planning history, which `main` does not carry.
+The Stage 2 implementation was discarded, along with the Stage 1 deterministic candidate assembler,
+its accuracy measurement, and the exemplar mining that fed agent prompts. A future attempt starts
+from scratch. Only `mechanical_verifier.py` remains: it checks hand-curation with no LLM involved,
+which is useful independent of any automation.
 
-The archived branch retains the measured transport findings — including that a stdio MCP server
-loses a startup race to `claude -p`, and that subprocess exit 0 does not mean success — alongside
-the implementation summary explaining what was built and why it stopped.
-
-**Also retired with it:** the Stage 1 deterministic candidate assembler
-(`build_candidate_rolls.py`), its accuracy measurement, and the exemplar mining
-(`build_exemplar_index.py` / `query_exemplars.py`) that existed to feed agent prompts. All are on the
-parked branch. `mechanical_verifier.py` was **kept on `main`** — it checks hand-curation with no LLM
-involved, which is useful independent of any automation.
+Two transport findings from the run are worth carrying forward: a stdio MCP server loses a
+startup race to `claude -p`, and subprocess exit 0 does not mean the run succeeded.
 
 ---
 
