@@ -10,6 +10,29 @@ deinspanjer/bcf-visualization-private-source
 The local checkout is `data/private-source/`, which is ignored by the public
 repo.
 
+## Why the EPUB comes from FicHub, not AO3
+
+The canonical EPUB is FicHub's export of the Sufficient Velocity thread, not
+AO3's download. The two texts are nearly identical, but in May 2026 a
+comparison found that the FicHub export carries data the pipeline depends on
+and the AO3 export does not:
+
+- FicHub keeps every "Jumpchain abilities this chapter:" perk footer as the
+  author posted it. The AO3 text is missing footers for chapters 48, 116, 160,
+  and 183, and perk extraction reads these footers.
+- FicHub keeps SV's per-post "Last edited:" stamps. These are the only
+  per-chapter revision dates, and `seed_chapter_publication_dates.py` reads
+  them. AO3 has none. AO3's Navigate Work page is still the source for
+  first-publication dates.
+- FicHub has one `chap_N.xhtml` file per chapter. AO3's Calibre export splits
+  long chapters across several files, so the chapter parsing would need
+  rework.
+
+AO3 adds only subject tags and a longer description, and nothing uses them.
+Changing the source would shift word offsets and chapter hrefs that curated
+roll positions depend on, so do not change it without planning to re-check
+the curation.
+
 ## Local Maintainer Workflow
 
 From the public repo root:
