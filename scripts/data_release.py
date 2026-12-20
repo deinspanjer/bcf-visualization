@@ -526,7 +526,10 @@ def write_current_runtime_manifest(
     allow_missing_required: bool = False,  # NEW
 ) -> Path:
     package_date = package_date or _today()
-    if allow_missing_required and not (source_dir / "visualization_facts.json").exists():
+    if allow_missing_required:
+        # Bootstrap pass runs right after chapter_facts.json is written and
+        # before visualization_facts.json is rebuilt, so any existing
+        # visualization_facts.json may describe an older story position.
         story = _bootstrap_story_freshness(source_dir)
     else:
         story = _story_freshness(source_dir)

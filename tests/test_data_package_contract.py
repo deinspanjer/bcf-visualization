@@ -1123,6 +1123,34 @@ def test_build_manifest_bootstrap_mode_allows_missing_runtime_required(tmp_path:
     )
 
 
+def test_bootstrap_manifest_takes_story_from_chapter_facts_over_stale_visualization_facts(
+    tmp_path: Path,
+) -> None:
+    """Pass 1 must describe the new chapter_facts story even when an older
+    visualization_facts.json from the previous build is still present."""
+    from scripts import data_release
+
+    old = [{"chapter_num": "1", "full_title": "1 Fixture"}]
+    new = old + [{"chapter_num": "2", "full_title": "2 New Chapter"}]
+    (tmp_path / "chapter_facts.json").write_text(
+        json.dumps({"schema_version": 1, "chapters": new}) + "\n"
+    )
+    (tmp_path / "visualization_facts.json").write_text(
+        json.dumps({"schema_version": 1, "chapters": old}) + "\n"
+    )
+
+    manifest_path = data_release.write_current_runtime_manifest(
+        source_dir=tmp_path,
+        package_date="20260101",
+        build_number=1,
+        source_commit="bootstrap-test",
+        allow_missing_required=True,
+    )
+    manifest = json.loads(manifest_path.read_text())
+    assert manifest["story_chapter_ordinal"] == len(new)
+    assert manifest["story_chapter_num"] == "2"
+
+
 def test_build_manifest_without_bootstrap_still_fails_on_missing_required(tmp_path: Path) -> None:
     """Pass 2 must hard-fail if the bundle is still missing (caught misconfiguration)."""
     from scripts import data_release
